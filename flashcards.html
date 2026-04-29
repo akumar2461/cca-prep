@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcards · CCA Prep</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page">
+  <nav class="global-nav">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> CCA Prep</a>
+      <div class="nav-links">
+        <a href="flashcards.html">Flashcards</a>
+        <a href="index.html#mocks">Mock Exams</a>
+        <a href="index.html#resources">Resources</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <h1 class="page-title">Flashcards.</h1>
+    <p class="page-sub" id="cards-meta">Loading…</p>
+
+    <div class="cards-toolbar" id="filter-toolbar">
+      <button class="filter-chip active" data-domain="all">All</button>
+      <button class="filter-chip" data-domain="agentic">Agentic Architecture</button>
+      <button class="filter-chip" data-domain="code">Claude Code</button>
+      <button class="filter-chip" data-domain="prompt">Prompt Engineering</button>
+      <button class="filter-chip" data-domain="tools">Tools &amp; MCP</button>
+      <button class="filter-chip" data-domain="context">Context &amp; Reliability</button>
+    </div>
+
+    <div class="cards-grid" id="cards-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Tap a card to flip. Each card is grounded in publicly available Anthropic documentation. Unofficial study aid.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>renderFlashcards();</script>
+</body>
+</html>

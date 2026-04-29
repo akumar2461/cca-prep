@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Exam · CCA Prep</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page exam-page">
+  <nav class="global-nav">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> CCA Prep</a>
+      <div class="nav-links">
+        <a href="flashcards.html">Flashcards</a>
+        <a href="index.html#mocks">Mock Exams</a>
+        <a href="index.html#resources">Resources</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="exam-header">
+      <h1 id="exam-title">Mock Exam</h1>
+      <div class="exam-progress" id="exam-progress"></div>
+      <div class="exam-timer" id="exam-timer">120:00</div>
+    </div>
+
+    <div class="notice" id="exam-intro">
+      <strong>How this works.</strong> 60 questions, 120 minutes. Domain mix matches the real CCA-F exam.
+      Pick the best answer per question; you can change answers any time. Submit when you're done — explanations appear after submission.
+      <p style="margin: 16px 0 0;"><button class="btn btn-primary" id="start-btn">Start exam</button></p>
+    </div>
+
+    <div id="questions-container"></div>
+
+    <div class="exam-actions" id="exam-actions" style="display:none;">
+      <button class="btn btn-primary" id="submit-btn">Submit exam</button>
+      <button class="btn btn-quiet" id="reset-btn">Reset</button>
+      <span id="answer-count" class="exam-progress" style="margin-left:auto"></span>
+    </div>
+
+    <div class="results-panel" id="results"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Unofficial practice exam. Passing the real CCA-F requires a separate proctored sitting through Anthropic.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>renderMockExam();</script>
+</body>
+</html>
