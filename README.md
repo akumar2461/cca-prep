@@ -2,7 +2,7 @@
 
 A free, community-built study site for the **Claude Certified Architect (CCA-F) Foundations** exam launched by Anthropic on March 12, 2026.
 
-**Live site:** _(filled in after first deploy)_
+**Live site:** https://akumar2461.github.io/cca-prep/
 
 ## What's inside
 
